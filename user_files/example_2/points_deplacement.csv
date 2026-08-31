@@ -1,0 +1,4 @@
+y_label,new_front_0,new_front_1,new_front_2,new_front_3,new_front_4,new_front_5,new_front_6,new_front_7,new_front_8,new_front_9,new_front_10,new_front_11,new_front_12,new_front_13,new_front_14,new_front_15,new_back_0,new_back_1,new_back_2,new_back_3,new_back_4,new_back_5,new_back_6,new_back_7,new_back_8,new_back_9,new_back_10,new_back_11,new_back_12,new_back_13,new_back_14,new_back_15
+x (mm),200.0,-98,199,-98,,,,,,-100,,,58,150,,87,1646,1852,1605.0,1863,,,,,,1950,,,1749,1850,,1749
+y (mm),-250,-224,-250,-225,,,,,,-200,,,-273,-273,,-125,-364,-335,-355.0,-304,,,,,,-330,,,-346,-346,,0
+z (mm),160.0,160,320,320.0,,,,100,,230,,,546,546,,765,160.0,160.0,330.0,335,200,,,,,205,,,600,600,,560

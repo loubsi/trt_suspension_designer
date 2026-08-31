@@ -1,0 +1,5 @@
+y_label,force_front_0,force_front_1,force_front_2,force_front_3,force_front_4,force_front_5,force_front_6,force_front_7,force_front_8,force_front_9,force_front_10,force_front_11,force_front_12,force_front_13,force_front_14,force_front_15,force_back_0,force_back_1,force_back_2,force_back_3,force_back_4,force_back_5,force_back_6,force_back_7,force_back_8,force_back_9,force_back_10,force_back_11,force_back_12,force_back_13,force_back_14,force_back_15
+x (N),,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,
+y (N),,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,
+z (N),,,,,,,,1000,,,,,,,,,,,,,,,,,,,,,,,,
+is_linked_to_frame 0/1,1.0,1,1,1,,,,,,1,,1,,,,,,,,,,,,,,,,,,,,
